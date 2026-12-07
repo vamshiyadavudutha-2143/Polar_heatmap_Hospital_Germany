@@ -1,0 +1,2 @@
+# POLAR heatmap core
+This folder contains reusable OpenLayers heatmap logic for integration into the exact POLAR version used by your course. The root app is a runnable standalone demonstration. Native POLAR plugin registration, host map access, layer lookup and settings UI still need to be implemented against the course repository's plugin API.
